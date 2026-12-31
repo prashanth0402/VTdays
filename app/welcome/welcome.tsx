@@ -2,6 +2,16 @@ import { useEffect, useState } from "react";
 
 export function Welcome() {
 const dayConfig = {
+  newyear: {
+    emoji: "🎆",
+    title: "Happy New Year, My Love",
+    color: "#6a1b9a",
+    question:
+      "To my wife and life partner: another year begins, and you are still my favourite part of it. Will you walk through 2027 with me? ✨",
+    answer:
+      "Happy New Year 2027! 🥂 Every year with you is my best one. I love you, today and always ❤️"
+  },
+
   rose: {
     emoji: "🌹",
     title: "Happy Rose Day",
@@ -72,7 +82,7 @@ const dayConfig = {
       "You are officially mine and I am officially yours… Happy Valentine’s my love ❤️✨"
   }
 };
-  const [config, setConfig] = useState(dayConfig.valentine);
+  const [config, setConfig] = useState(dayConfig.newyear);
     const [yesClicked, setYesClicked] = useState(false);
   const [noPos, setNoPos] = useState({ x: 0, y: 0 });
    useEffect(() => {
