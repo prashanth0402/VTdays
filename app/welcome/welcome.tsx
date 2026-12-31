@@ -4,12 +4,12 @@ export function Welcome() {
 const dayConfig = {
   newyear: {
     emoji: "🎆",
-    title: "Happy New Year, My Love",
+    title: "Happy New Year, My Love Ragamaalya",
     color: "#6a1b9a",
     question:
-      "To my wife and life partner: another year begins, and you are still my favourite part of it. Will you walk through 2027 with me? ✨",
+      "Ragamaalya, my wife and life partner: another year begins, and you are still my favourite part of it. Will you walk through 2027 with me? ✨",
     answer:
-      "Happy New Year 2027! 🥂 Every year with you is my best one. I love you, today and always ❤️"
+      "Happy New Year 2027, Ragamaalya! 🥂 Every year with you is my best one. I love you, today and always ❤️"
   },
 
   rose: {
